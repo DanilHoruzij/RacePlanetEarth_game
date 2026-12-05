@@ -1,4 +1,4 @@
-[gd_scene load_steps=70 format=2]
+[gd_scene load_steps=71 format=2]
 
 [ext_resource path="res://Scenes/Player.tscn" type="PackedScene" id=1]
 [ext_resource path="res://file_rpe/textures/dirt_mercury.png" type="Texture" id=2]
@@ -16,6 +16,7 @@
 [ext_resource path="res://file_rpe/textures/background_mercury.png" type="Texture" id=14]
 [ext_resource path="res://Code/Level.gd" type="Script" id=15]
 [ext_resource path="res://Scenes/Rocket.tscn" type="PackedScene" id=16]
+[ext_resource path="res://Scenes/Trap.tscn" type="PackedScene" id=17]
 
 [sub_resource type="Resource" id=32]
 script = ExtResource( 3 )
@@ -462,3 +463,9 @@ texture = ExtResource( 13 )
 
 [node name="Rocket" parent="." instance=ExtResource( 16 )]
 position = Vector2( 30035, 1394 )
+question_text = "Введите пароль от ракеты
+
+ (подсказка пароль это название планеты)"
+
+[node name="Trap" parent="." instance=ExtResource( 17 )]
+position = Vector2( 15047, 2592 )
