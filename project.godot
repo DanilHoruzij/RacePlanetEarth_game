@@ -178,7 +178,7 @@ _global_script_class_icons={
 
 config/name="RacePlanetEarth"
 run/main_scene="res://Levels/Level1.tscn"
-config/icon="res://icon.png"
+config/icon="res://rpe_icon.png"
 
 [display]
 
