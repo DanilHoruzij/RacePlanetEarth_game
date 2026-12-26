@@ -1,0 +1,527 @@
+[gd_scene load_steps=76 format=2]
+
+[ext_resource path="res://Scenes/Player.tscn" type="PackedScene" id=1]
+[ext_resource path="res://file_rpe/textures/dirt_venus.png" type="Texture" id=2]
+[ext_resource path="res://addons/rmsmartshape/vertex_properties.gd" type="Script" id=3]
+[ext_resource path="res://addons/rmsmartshape/normal_range.gd" type="Script" id=4]
+[ext_resource path="res://addons/rmsmartshape/materials/edge_material_metadata.gd" type="Script" id=5]
+[ext_resource path="res://addons/rmsmartshape/materials/shape_material.gd" type="Script" id=6]
+[ext_resource path="res://addons/rmsmartshape/shapes/point.gd" type="Script" id=7]
+[ext_resource path="res://addons/rmsmartshape/materials/edge_material.gd" type="Script" id=8]
+[ext_resource path="res://addons/rmsmartshape/shapes/point_array.gd" type="Script" id=9]
+[ext_resource path="res://file_rpe/textures/grass_venus.png" type="Texture" id=10]
+[ext_resource path="res://addons/rmsmartshape/shapes/shape_closed.gd" type="Script" id=11]
+[ext_resource path="res://file_rpe/music_audio/venus_music.wav" type="AudioStream" id=12]
+[ext_resource path="res://file_rpe/textures/sun.png" type="Texture" id=13]
+[ext_resource path="res://file_rpe/textures/background_venus.png" type="Texture" id=14]
+[ext_resource path="res://Code/Level.gd" type="Script" id=15]
+[ext_resource path="res://Scenes/Rocket.tscn" type="PackedScene" id=16]
+[ext_resource path="res://Scenes/Trap.tscn" type="PackedScene" id=17]
+[ext_resource path="res://file_rpe/textures/sign_info.png" type="Texture" id=18]
+[ext_resource path="res://file_rpe/textures/arial.ttf" type="DynamicFontData" id=19]
+
+[sub_resource type="DynamicFont" id=81]
+size = 36
+extra_spacing_char = 10
+font_data = ExtResource( 19 )
+
+[sub_resource type="Resource" id=82]
+script = ExtResource( 3 )
+texture_idx = 0
+flip = false
+width = 1.0
+
+[sub_resource type="Resource" id=83]
+script = ExtResource( 7 )
+position = Vector2( -9929.86, 1606.96 )
+point_in = Vector2( 0, 0 )
+point_out = Vector2( 0, 0 )
+properties = SubResource( 82 )
+
+[sub_resource type="Resource" id=84]
+script = ExtResource( 3 )
+texture_idx = 0
+flip = false
+width = 1.0
+
+[sub_resource type="Resource" id=85]
+script = ExtResource( 7 )
+position = Vector2( 11293.2, 6608.8 )
+point_in = Vector2( 0, 0 )
+point_out = Vector2( 0, 0 )
+properties = SubResource( 84 )
+
+[sub_resource type="Resource" id=86]
+script = ExtResource( 3 )
+texture_idx = 0
+flip = false
+width = 1.0
+
+[sub_resource type="Resource" id=87]
+script = ExtResource( 7 )
+position = Vector2( -9929.86, 1606.96 )
+point_in = Vector2( 0, 0 )
+point_out = Vector2( 0, 0 )
+properties = SubResource( 86 )
+
+[sub_resource type="Resource" id=88]
+script = ExtResource( 3 )
+texture_idx = -1
+flip = false
+width = 1.0
+
+[sub_resource type="Resource" id=89]
+script = ExtResource( 7 )
+position = Vector2( -10031.4, 5989.46 )
+point_in = Vector2( 0, 0 )
+point_out = Vector2( 0, 0 )
+properties = SubResource( 88 )
+
+[sub_resource type="Resource" id=90]
+script = ExtResource( 3 )
+texture_idx = 5
+flip = false
+width = 1.0
+
+[sub_resource type="Resource" id=91]
+script = ExtResource( 7 )
+position = Vector2( -8268.97, -5765.22 )
+point_in = Vector2( -1439.61, 0 )
+point_out = Vector2( 1439.61, 0 )
+properties = SubResource( 90 )
+
+[sub_resource type="Resource" id=92]
+script = ExtResource( 3 )
+texture_idx = 0
+flip = false
+width = 1.0
+
+[sub_resource type="Resource" id=93]
+script = ExtResource( 7 )
+position = Vector2( -126.357, 1945 )
+point_in = Vector2( -790.213, 35.9189 )
+point_out = Vector2( 790.213, -35.9189 )
+properties = SubResource( 92 )
+
+[sub_resource type="Resource" id=94]
+script = ExtResource( 3 )
+texture_idx = 2
+flip = false
+width = 0.8
+
+[sub_resource type="Resource" id=95]
+script = ExtResource( 7 )
+position = Vector2( -1514.01, 1461.64 )
+point_in = Vector2( -597.636, -128.446 )
+point_out = Vector2( 597.636, 128.446 )
+properties = SubResource( 94 )
+
+[sub_resource type="Resource" id=96]
+script = ExtResource( 3 )
+texture_idx = -2
+flip = false
+width = 1.0
+
+[sub_resource type="Resource" id=97]
+script = ExtResource( 7 )
+position = Vector2( 2510.07, 1253.34 )
+point_in = Vector2( -1005.73, 17.9594 )
+point_out = Vector2( 1005.73, -17.9594 )
+properties = SubResource( 96 )
+
+[sub_resource type="Resource" id=98]
+script = ExtResource( 3 )
+texture_idx = -4
+flip = false
+width = 1.0
+
+[sub_resource type="Resource" id=99]
+script = ExtResource( 7 )
+position = Vector2( 5659.6, 2832.68 )
+point_in = Vector2( -1130.16, 107.635 )
+point_out = Vector2( 1130.16, -107.635 )
+properties = SubResource( 98 )
+
+[sub_resource type="Resource" id=134]
+script = ExtResource( 3 )
+texture_idx = -6
+flip = false
+width = 1.0
+
+[sub_resource type="Resource" id=101]
+script = ExtResource( 7 )
+position = Vector2( 9735.71, 1237.42 )
+point_in = Vector2( -1453.07, 80.726 )
+point_out = Vector2( 1453.07, -80.726 )
+properties = SubResource( 134 )
+
+[sub_resource type="Resource" id=102]
+script = ExtResource( 3 )
+texture_idx = 0
+flip = false
+width = 1.0
+
+[sub_resource type="Resource" id=103]
+script = ExtResource( 7 )
+position = Vector2( 1007.89, 1704.7 )
+point_in = Vector2( 0, 0 )
+point_out = Vector2( 0, 0 )
+properties = SubResource( 102 )
+
+[sub_resource type="Resource" id=104]
+script = ExtResource( 3 )
+texture_idx = -6
+flip = false
+width = 1.0
+
+[sub_resource type="Resource" id=105]
+script = ExtResource( 7 )
+position = Vector2( 36690.3, 5773.08 )
+point_in = Vector2( 0, 0 )
+point_out = Vector2( 0, 0 )
+properties = SubResource( 104 )
+
+[sub_resource type="Resource" id=131]
+script = ExtResource( 3 )
+texture_idx = 1
+flip = false
+width = 1.2
+
+[sub_resource type="Resource" id=107]
+script = ExtResource( 7 )
+position = Vector2( 12300.6, 1361.84 )
+point_in = Vector2( 0, 0 )
+point_out = Vector2( 0, 0 )
+properties = SubResource( 131 )
+
+[sub_resource type="Resource" id=108]
+script = ExtResource( 3 )
+texture_idx = 3
+flip = false
+width = 1.0
+
+[sub_resource type="Resource" id=109]
+script = ExtResource( 7 )
+position = Vector2( 20259.4, 1682.63 )
+point_in = Vector2( -2822.22, 60.4763 )
+point_out = Vector2( 2822.22, -60.4763 )
+properties = SubResource( 108 )
+
+[sub_resource type="Resource" id=110]
+script = ExtResource( 3 )
+texture_idx = 4
+flip = false
+width = 1.0
+
+[sub_resource type="Resource" id=111]
+script = ExtResource( 7 )
+position = Vector2( 14863.3, 2750.44 )
+point_in = Vector2( -837.202, -266.383 )
+point_out = Vector2( 837.202, 266.383 )
+properties = SubResource( 110 )
+
+[sub_resource type="Resource" id=112]
+script = ExtResource( 3 )
+texture_idx = 2
+flip = false
+width = 1.0
+
+[sub_resource type="Resource" id=113]
+script = ExtResource( 7 )
+position = Vector2( 24271.4, 2614.87 )
+point_in = Vector2( 0, 0 )
+point_out = Vector2( 0, 0 )
+properties = SubResource( 112 )
+
+[sub_resource type="Resource" id=114]
+script = ExtResource( 3 )
+texture_idx = -3
+flip = false
+width = 0.9
+
+[sub_resource type="Resource" id=115]
+script = ExtResource( 7 )
+position = Vector2( -5870.78, 1511.45 )
+point_in = Vector2( 0, 0 )
+point_out = Vector2( 0, 0 )
+properties = SubResource( 114 )
+
+[sub_resource type="Resource" id=116]
+script = ExtResource( 3 )
+texture_idx = 0
+flip = false
+width = 1.0
+
+[sub_resource type="Resource" id=117]
+script = ExtResource( 7 )
+position = Vector2( -6600.78, -436.32 )
+point_in = Vector2( 0, 0 )
+point_out = Vector2( 0, 0 )
+properties = SubResource( 116 )
+
+[sub_resource type="Resource" id=118]
+script = ExtResource( 3 )
+texture_idx = 0
+flip = false
+width = 1.0
+
+[sub_resource type="Resource" id=119]
+script = ExtResource( 7 )
+position = Vector2( 24946, 3225.6 )
+point_in = Vector2( 0, 0 )
+point_out = Vector2( 0, 0 )
+properties = SubResource( 118 )
+
+[sub_resource type="Resource" id=120]
+script = ExtResource( 3 )
+texture_idx = 0
+flip = false
+width = 1.0
+
+[sub_resource type="Resource" id=121]
+script = ExtResource( 7 )
+position = Vector2( 36639.4, 3369.02 )
+point_in = Vector2( 0, 0 )
+point_out = Vector2( 0, 0 )
+properties = SubResource( 120 )
+
+[sub_resource type="Resource" id=122]
+script = ExtResource( 3 )
+texture_idx = 0
+flip = false
+width = 1.0
+
+[sub_resource type="Resource" id=123]
+script = ExtResource( 7 )
+position = Vector2( -10171.3, 5695.84 )
+point_in = Vector2( 0, 0 )
+point_out = Vector2( 0, 0 )
+properties = SubResource( 122 )
+
+[sub_resource type="Resource" id=124]
+script = ExtResource( 3 )
+texture_idx = 0
+flip = false
+width = 1.0
+
+[sub_resource type="Resource" id=125]
+script = ExtResource( 7 )
+position = Vector2( 34714.7, -5334.65 )
+point_in = Vector2( -1945.32, -60.4761 )
+point_out = Vector2( 1945.32, 60.4761 )
+properties = SubResource( 124 )
+
+[sub_resource type="Resource" id=126]
+script = ExtResource( 3 )
+texture_idx = 0
+flip = false
+width = 1.0
+
+[sub_resource type="Resource" id=127]
+script = ExtResource( 7 )
+position = Vector2( 31236.6, 3233.69 )
+point_in = Vector2( 0, 0 )
+point_out = Vector2( 0, 0 )
+properties = SubResource( 126 )
+
+[sub_resource type="Resource" id=128]
+script = ExtResource( 3 )
+texture_idx = -3
+flip = false
+width = 1.0
+
+[sub_resource type="Resource" id=129]
+script = ExtResource( 7 )
+position = Vector2( 36831.6, 5436.54 )
+point_in = Vector2( 0, 0 )
+point_out = Vector2( 0, 0 )
+properties = SubResource( 128 )
+
+[sub_resource type="Resource" id=135]
+script = ExtResource( 3 )
+texture_idx = 3
+flip = false
+width = 1.0
+
+[sub_resource type="Resource" id=133]
+script = ExtResource( 7 )
+position = Vector2( 13397.7, 1472.18 )
+point_in = Vector2( -216, -64 )
+point_out = Vector2( 216, 64 )
+properties = SubResource( 135 )
+
+[sub_resource type="Resource" id=130]
+script = ExtResource( 9 )
+_points = {
+0: SubResource( 83 ),
+2: SubResource( 85 ),
+3: SubResource( 87 ),
+4: SubResource( 89 ),
+5: SubResource( 91 ),
+7: SubResource( 93 ),
+8: SubResource( 95 ),
+9: SubResource( 97 ),
+10: SubResource( 99 ),
+11: SubResource( 101 ),
+14: SubResource( 103 ),
+15: SubResource( 105 ),
+16: SubResource( 107 ),
+17: SubResource( 109 ),
+19: SubResource( 111 ),
+23: SubResource( 113 ),
+29: SubResource( 115 ),
+30: SubResource( 117 ),
+32: SubResource( 119 ),
+33: SubResource( 121 ),
+34: SubResource( 123 ),
+35: SubResource( 125 ),
+36: SubResource( 127 ),
+37: SubResource( 129 ),
+40: SubResource( 133 )
+}
+_point_order = [ 0, 5, 30, 29, 8, 7, 14, 9, 10, 11, 16, 40, 19, 17, 23, 32, 36, 35, 33, 37, 15, 2, 4, 34, 3 ]
+_constraints = {
+[ 0, 3 ]: 15
+}
+_next_key = 41
+_material_overrides = {
+}
+
+[sub_resource type="Resource" id=28]
+script = ExtResource( 8 )
+textures = [ ExtResource( 10 ) ]
+texture_normals = [  ]
+textures_corner_outer = [  ]
+textures_corner_inner = [  ]
+texture_normals_corner_outer = [  ]
+texture_normals_corner_inner = [  ]
+textures_taper_left = [  ]
+textures_taper_right = [  ]
+texture_normals_taper_left = [  ]
+texture_normals_taper_right = [  ]
+randomize_texture = false
+use_corner_texture = true
+use_taper_texture = true
+fit_mode = 0
+
+[sub_resource type="Resource" id=29]
+script = ExtResource( 4 )
+begin = 0.0
+distance = 360.0
+edgeRendering = Vector2( 0, 0 )
+
+[sub_resource type="Resource" id=30]
+script = ExtResource( 5 )
+edge_material = SubResource( 28 )
+normal_range = SubResource( 29 )
+weld = true
+render = true
+z_index = 0
+z_as_relative = true
+offset = 0.0
+
+[sub_resource type="Resource" id=31]
+script = ExtResource( 6 )
+_edge_meta_materials = [ SubResource( 30 ) ]
+fill_textures = [ ExtResource( 2 ) ]
+fill_texture_normals = [  ]
+fill_texture_z_index = -10
+fill_texture_show_behind_parent = false
+fill_mesh_offset = 0.0
+render_offset = 0.0
+
+[node name="Level2" type="Node2D"]
+script = ExtResource( 15 )
+level_gravity = 90.0
+
+[node name="SignInfo" type="Sprite" parent="."]
+position = Vector2( -3421, 1069 )
+scale = Vector2( 1.5, 1.5 )
+texture = ExtResource( 18 )
+
+[node name="Label" type="Label" parent="SignInfo"]
+margin_left = -101.333
+margin_top = 85.3333
+margin_right = 166.667
+margin_bottom = 126.333
+custom_fonts/font = SubResource( 81 )
+text = "ВЕНЕРА"
+
+[node name="Player" parent="." instance=ExtResource( 1 )]
+position = Vector2( -4811, 724 )
+
+[node name="Camera2D" type="Camera2D" parent="Player"]
+offset = Vector2( 0, -200 )
+current = true
+zoom = Vector2( 1.7, 1.7 )
+offset_h = 0.75
+drag_margin_left = 0.8
+editor_draw_drag_margin = true
+
+[node name="StaticBody2D" type="StaticBody2D" parent="."]
+
+[node name="SS2D_Shape_Closed" type="Node2D" parent="StaticBody2D"]
+script = ExtResource( 11 )
+_points = SubResource( 130 )
+shape_material = SubResource( 31 )
+tessellation_stages = 5
+tessellation_tolerence = 4.0
+flip_edges = false
+render_edges = true
+collision_size = 32.0
+collision_offset = 0.0
+collision_polygon_node_path = NodePath("../CollisionPolygon2D")
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="StaticBody2D"]
+modulate = Color( 1, 1, 1, 0.3 )
+polygon = PoolVector2Array( -9929.86, 1606.96, -9639.27, -2079.13, -9427.13, -3432.62, -9135.82, -4613.32, -8956.83, -5084.88, -8858.36, -5281.51, -8753.66, -5448.45, -8698.92, -5519.94, -8642.56, -5582.99, -8584.55, -5637.26, -8524.86, -5682.43, -8463.49, -5718.14, -8400.39, -5744.07, -8335.56, -5759.88, -8268.97, -5765.22, -8202.37, -5761.36, -8137.52, -5749.93, -8074.41, -5731.19, -8012.99, -5705.37, -7953.27, -5672.73, -7895.2, -5633.49, -7838.77, -5587.92, -7783.96, -5536.24, -7679.1, -5415.58, -7580.44, -5273.44, -7400.98, -4932.58, -7244.15, -4529.27, -7108.5, -4079.12, -6895.02, -3100.77, -6600.78, -436.321, -5870.73, 1511.38, -1872.8, 1426.9, -1661.43, 1441.03, -1514.01, 1461.64, -1408.62, 1488.63, -1315.21, 1520.76, -1231.74, 1557.02, -1156.19, 1596.41, -892.401, 1764.96, -755.101, 1841.72, -677.983, 1874.68, -592.507, 1902.7, -496.64, 1924.74, -388.348, 1939.82, -265.598, 1946.91, -126.357, 1945.01, 384.241, 1892.3, 737.099, 1811.38, 941.791, 1737.19, 1007.89, 1704.69, 1101.18, 1636.7, 1218.01, 1566.62, 1381.83, 1485.75, 1592.8, 1404.04, 1851.06, 1331.44, 2156.77, 1277.89, 2510.07, 1253.34, 2604.38, 1256.6, 2698.76, 1269.3, 2793.23, 1290.8, 2887.8, 1320.46, 3077.34, 1401.64, 3267.55, 1507.67, 4431.6, 2375.53, 4832.13, 2628.79, 5035.46, 2725.36, 5241.04, 2794.99, 5344.72, 2818.08, 5449.03, 2832.49, 5553.98, 2837.57, 5659.6, 2832.68, 5875.66, 2797.92, 6099.62, 2736.54, 6568.94, 2549.37, 8644.73, 1505.6, 9189.73, 1324.73, 9462.89, 1267.46, 9735.71, 1237.42, 10749.5, 1222.8, 11563.1, 1269.36, 12300.6, 1361.84, 13135.2, 1427.94, 13288.6, 1449.06, 13397.7, 1472.17, 13408, 1475.82, 13418.6, 1480.72, 13440.6, 1494.16, 13463.8, 1512.2, 13488.4, 1534.55, 13600.1, 1661.45, 13897.6, 2035.42, 14088.6, 2245.8, 14311.5, 2447.33, 14435.7, 2539.04, 14568.8, 2621.66, 14711.2, 2692.89, 14863.3, 2750.44, 14944.4, 2770.98, 15030.9, 2783.01, 15122.6, 2787.02, 15219.8, 2783.52, 15430.3, 2756, 15662.8, 2704.48, 18343.4, 1912.44, 19251.6, 1756.8, 20259.4, 1682.63, 21242.1, 1705.32, 22076.9, 1802.77, 22769.1, 1951.02, 23323.7, 2126.07, 23746.1, 2303.96, 24041.4, 2460.7, 24214.7, 2572.33, 24271.4, 2614.87, 24946, 3225.57, 31236.5, 3233.6, 32246.2, -1073.16, 32759.3, -2650.15, 33350.6, -4021.36, 33671.3, -4566.38, 33837.3, -4792.64, 34006.7, -4983.84, 34179.4, -5136.82, 34266.8, -5197.98, 34355.1, -5248.39, 34444, -5287.66, 34533.6, -5315.39, 34623.8, -5331.19, 34714.7, -5334.65, 34804.4, -5325.6, 34891.4, -5304.36, 34975.5, -5271.35, 35056.9, -5226.94, 35135.6, -5171.54, 35211.6, -5105.53, 35285.1, -5029.32, 35355.9, -4943.3, 35490.2, -4743.4, 35614.7, -4508.97, 35836.1, -3949.19, 36178.6, -2554.18, 36406.5, -960.136, 36639.4, 3369.02, 36831.6, 5436.54, 36690.3, 5773.14, 11293.2, 6608.8, -10031.4, 5989.52, -10171.3, 5695.84 )
+
+[node name="Music_Level2" type="AudioStreamPlayer" parent="."]
+pause_mode = 2
+stream = ExtResource( 12 )
+autoplay = true
+
+[node name="CanvasLayer" type="CanvasLayer" parent="."]
+layer = -100
+
+[node name="TextureRect" type="TextureRect" parent="CanvasLayer"]
+anchor_right = 1.0
+anchor_bottom = 1.0
+texture = ExtResource( 14 )
+expand = true
+
+[node name="Sprite" type="Sprite" parent="CanvasLayer"]
+position = Vector2( 948, 553 )
+texture = ExtResource( 13 )
+
+[node name="AcidRain" type="CPUParticles2D" parent="CanvasLayer"]
+position = Vector2( 952, -44 )
+amount = 130
+lifetime = 5.0
+emission_shape = 2
+emission_rect_extents = Vector2( 1040, 10 )
+scale_amount = 8.0
+color = Color( 0.0235294, 0.933333, 0.207843, 1 )
+
+[node name="Rocket" parent="." instance=ExtResource( 16 )]
+position = Vector2( 30035, 1394 )
+question_text = "Введите пароль от ракеты
+
+ (подсказка, пароль -  это название планеты)"
+correct_answer = "венера"
+next_level_path = "res://Scenes/Credits.tscn"
+
+[node name="Trap" parent="." instance=ExtResource( 17 )]
+position = Vector2( 5532, 2635 )
+question_text = "Вы врезались в камень! Чтобы он уступил дорогу, ответьте на его вопрос: какой по счёту от Солнца является планета Венера?
+
+Варианты: Пятой, Второй, Шестой"
+correct_answer = "второй"
+
+[node name="Trap2" parent="." instance=ExtResource( 17 )]
+position = Vector2( 15157, 2575 )
+question_text = "Вы врезались в камень! Чтобы он уступил дорогу, ответьте на его вопрос: какой дождь идет на Венере?
+(Введите просто ответ без пояснения в скобках)
+
+Варианты: Обычный (как на Земле), Отсутствует (дождя на Венере нет), Кислотный (дождь состоит из кислоты)"
+correct_answer = "кислотный"
