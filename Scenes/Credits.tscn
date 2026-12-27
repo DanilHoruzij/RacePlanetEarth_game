@@ -29,9 +29,9 @@ anchor_left = 0.5
 anchor_top = 1.0
 anchor_right = 0.5
 anchor_bottom = 1.0
-margin_left = -410.0
+margin_left = -510.0
 margin_top = 120.0
-margin_right = 441.0
+margin_right = 513.0
 margin_bottom = 780.0
 custom_fonts/font = SubResource( 1 )
 text = "Поздравляем !
@@ -41,7 +41,7 @@ text = "Поздравляем !
 
 Разработчик:  Данил Хоружий
 Руководитель проекта: Ольга Васильевна
-Идею продолжать игру за правильный ответ предложил:
+Идею продолжать игру за правильный ответ предложил: Bendy_777
 
 Игра создана на движоке: Godot 3.5.1
 Графика создана в: GIMP
